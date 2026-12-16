@@ -61,6 +61,17 @@ show_water_heater_control: true
 dashboards: "Maison=/lovelace/maison, Énergie=/energy"   # bouton 🗂, facultatif
 ```
 
+## La nuit
+
+L'écran peut se tamiser la nuit (désactivé par défaut), avec un réglage séparé pour les cartes et les chiffres, le décor et l'obscurité de la scène. Quand la carte n'est pas à l'écran, l'animation se met en pause.
+
+```yaml
+dim_night: true
+card_brightness: 0.8
+night_brightness: 0.6
+night_level: 0.4
+```
+
 ## Prix, heures creuses et seuils
 
 Tout se règle dans l'éditeur visuel (sections « Prix, heures creuses et seuils » et « Affichage et animations ») ou dans le menu ☰ de la carte.
